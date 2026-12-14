@@ -23,7 +23,7 @@ Hosted by Damon Bodine and Ian Kiku, presented by Claude Community Events.
 | 5:20 | Welcome and QWELL's challenge briefs |
 | 5:40 | Teams form and kick off |
 | 5:50 | Build, with mentors around the room |
-| **8:15** | **Submissions due** |
+| **8:00** | **Submissions due** |
 | 8:20 | Team demos |
 | 8:45 | Judging and awards |
 | 9:00 | Close |
