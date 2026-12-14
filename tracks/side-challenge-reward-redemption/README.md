@@ -10,7 +10,7 @@
 
 The Executive Director called reward redemption "one of the big scary hurdles this month", and the January beta of reward flows depends on it. Today a member gets a `QW-` code with a 15-minute timer, and staff tap "Mark redeemed" on the member's phone. Partners use Square, Toast, Clover and other systems, and a few have only a cash register. At a full-service chain the guest never sees the POS: the server takes the card to a terminal, so a server or manager has to type a discount code, and that POS accepts only codes it already knows. Some counters have no internet, and staff change often. Any friction for the business is a problem, and every POS integration costs development time, so QWELL has to choose the order.
 
-## One workflow to demo by 8:15
+## One workflow to demo by 8:00
 
 A member taps "I'm redeeming it now", confirms they're at the store, and the timer starts on the phone. Pick two places with different setups, such as a partner from `place_methods.csv` and a restaurant from `restaurant_cases.csv`. Staff redeem the reward by typing a pool code at a card terminal or by scanning a QR. Then try the same code again and show it's refused, and show a code used after its window being refused. Show the fallback at a counter with no internet. All the way through, show what staff see and that it reveals nothing about the member. The rules agreed on the team's December 7 call are in `redemption_rules.md`; if your design changes one, say which and why.
 

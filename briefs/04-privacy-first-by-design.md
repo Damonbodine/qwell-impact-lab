@@ -16,7 +16,7 @@ A GREATER member redeems a reward by confirming on their phone. They get a code 
 
 Partners use different point-of-sale systems, including Square, Toast and Clover, and some have only a cash register. New staff often don't know what to do with a code. One partner wrote in to say a cashier just handed over the coffee without checking. Meanwhile, the business must never learn who the member is.
 
-### What "done" looks like by 8:15
+### What "done" looks like by 8:00
 
 A counter-side way to check and use a code that works for any partner, whatever their register. Demo these four cases against the mock API's staff endpoints: a valid code, a code from a different store, an expired code, and a code someone tries to use twice. Show exactly what the cashier sees, and show that it reveals nothing about the member.
 
@@ -44,7 +44,7 @@ QWELL's research lead, who wants to share what the wellbeing survey found with p
 
 The survey asks about loneliness and belonging, and also about ZIP code, age band, gender identity, sexual orientation, race and housing. Each of those is harmless alone, but together they can point to one person. More than a third of the rows in the sample are the only row with their combination of ZIP, age band, gender and race. Some free-text answers include names, emails, phone numbers, workplaces, or descriptions like "I'm the only trans bartender on my block".
 
-### What "done" looks like by 8:15
+### What "done" looks like by 8:00
 
 A tool that takes [`data/privacy/survey_responses.csv`](../data/privacy/survey_responses.csv) and `survey_free_text.jsonl`, and produces:
 

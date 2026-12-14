@@ -10,7 +10,7 @@
 
 An ActBlue for Charities or BetterUnite receipt closes a transaction. QWELL still needs personal follow-up, relevant program news and a way to recognize larger opportunities. For new prospects, finding a credible giving record and the right decision-maker takes scarce volunteer time. Baseline both research and stewardship time in January.
 
-## Choose one relationship to demo by 8:15
+## Choose one relationship to demo by 8:00
 
 **Existing donor:** Ingest a $25 monthly gift once, record the receipt status and export a traceable gift row for year-end review. Choose a personal follow-up from the donor’s interests, then advance time through a mission update and a verified outcome. Reassess giving capacity when new evidence arrives. Distinguish past gifts, an explicitly stated giving range, interest in a larger gift, and unknown capacity. Show what warrants a personal conversation, who owns it and when outreach stops.
 

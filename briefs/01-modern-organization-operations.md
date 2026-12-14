@@ -12,7 +12,7 @@ It's Monday morning, December 14. Since Wednesday, 34 messages have come into th
 
 The task tracker has stale and duplicate items. Action items from last week's meetings never made it into the tracker. Grant and sponsor deadlines are coming up. Each lead only sees part of the picture, so thank-you notes, renewals and replies slip.
 
-## What "done" looks like by 8:15
+## What "done" looks like by 8:00
 
 A working **Monday briefing** for the sample week. It reads the files in [`data/org-ops/`](../data/org-ops/) and produces:
 

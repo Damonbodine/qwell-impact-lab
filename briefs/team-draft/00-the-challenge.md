@@ -33,7 +33,7 @@ Choose the three to five roles. For each, show what the person decides, what age
 
 Choose your entry point. Demonstrate one complete relationship or research workflow across several simulated weeks. Show the triggering event, the agent’s decision and action, a response that changes the plan, and the next person or system that uses the result. Teams design the forms, openings, messages and CRM. For example, the gift log feeds finance, approved outcomes feed donor updates, and outstanding decisions feed Clayton’s weekly digest. A file exchange can demonstrate any of those handoffs.
 
-### What Clayton should see at 8:15
+### What Clayton should see at 8:00
 
 Run a routine case without the director clicking “approve” at every step. Then replay a duplicate, a changed preference or an exception. Show how the system remembers its decision. Give the director a short update with progress, the next action and anything that needs judgment. Keep anonymous research separate from identifiable community relationships.
 

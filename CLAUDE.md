@@ -4,7 +4,7 @@ Context for Claude Code. It loads automatically when a team opens this repo in C
 
 ## What this repo is
 
-The starter pack for the QWELL × Claude Code Impact Lab in Austin on Monday, December 14, 2026, 5 to 9 pm. Submissions are due at 8:15 pm and demos start at 8:20. QWELL Community Foundation is an Austin LGBTQIA+ nonprofit, and GREATER (greaterapp.org) is its anonymous community app. Each team builds one working prototype in one evening for one of four tracks: Modern Organization Operations, Revenue and Community Manager Agents, Impact Dashboards, and Privacy-First by Design. Everything in `data/` is synthetic.
+The starter pack for the QWELL × Claude Code Impact Lab in Austin on Monday, December 14, 2026, 5 to 9 pm. Submissions are due at 8:00 pm and demos start at 8:20. QWELL Community Foundation is an Austin LGBTQIA+ nonprofit, and GREATER (greaterapp.org) is its anonymous community app. Each team builds one working prototype in one evening for one of four tracks: Modern Organization Operations, Revenue and Community Manager Agents, Impact Dashboards, and Privacy-First by Design. Everything in `data/` is synthetic.
 
 Before planning a build, read `CONTEXT.md` (QWELL, GREATER and a glossary), `GUARDRAILS.md` (the rules), the team's track page in `tracks/`, the full brief it links to, `data/README.md`, and the README in the track's data folder.
 

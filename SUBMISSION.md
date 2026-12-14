@@ -1,6 +1,6 @@
 # Submission template
 
-Copy this file to the root of your team's repo as `SUBMISSION.md`, fill in every section, and send your repo link to the organizers by **8:15 pm**. Short answers are fine. Judges read it alongside your demo (see [`JUDGING.md`](JUDGING.md)), and QWELL uses it to decide what to pick up in January.
+Copy this file to the root of your team's repo as `SUBMISSION.md`, fill in every section, and send your repo link to the organizers by **8:00 pm**. Short answers are fine. Judges read it alongside your demo (see [`JUDGING.md`](JUDGING.md)), and QWELL uses it to decide what to pick up in January.
 
 Everything built at the Impact Lab is open source and donated to QWELL. Keep API keys, real names of members or donors, and real contact details out of this file and your repo.
 
@@ -14,7 +14,7 @@ Everything built at the Impact Lab is open source and donated to QWELL. Keep API
 
 **Summary.** One paragraph: what you built, who at QWELL uses it, and what changes for them.
 
-## 2. The demo judges see by 8:15
+## 2. The demo judges see by 8:00
 
 Describe the run you'll show, step by step, using the pack's fictional data. The QWELL team asks every team to show these four things:
 

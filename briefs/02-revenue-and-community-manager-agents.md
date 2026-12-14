@@ -12,7 +12,7 @@ GREATER's beta launches in January, and rewards only work if local businesses of
 
 The CRO has a list of 161 Austin businesses. About 40 are partners already, some are mid-conversation, and roughly 80 have never been contacted. With 10 hours a week, the CRO can't research each one, decide who is a good fit, write a personal first message and keep up with follow-ups. Some businesses on the list shouldn't be contacted at all.
 
-## What "done" looks like by 8:15
+## What "done" looks like by 8:00
 
 A **prospecting agent** that works through [`data/shared/businesses.csv`](../data/shared/businesses.csv) and:
 

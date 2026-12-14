@@ -8,7 +8,7 @@
 
 **If you crack it.** The Executive Director opens one short update and sees who should hear from QWELL next, what QWELL can say to them and where a person needs to step in. Routine follow-up keeps moving between shifts, and nobody gets an ask they already turned down.
 
-## What to demo by 8:15
+## What to demo by 8:00
 
 ### First, the minimum
 

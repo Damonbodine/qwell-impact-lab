@@ -8,9 +8,9 @@
 
 **If you crack it.** Every new volunteer hears back quickly and gets a task that fits, without the operations lead doing each step by hand. Clayton reads one short digest that shows which decisions need a person.
 
-## What to demo by 8:15
+## What to demo by 8:00
 
-Get the minimum working first, so your team has something to show at 8:15. Then build toward the full brief.
+Get the minimum working first, so your team has something to show at 8:00. Then build toward the full brief.
 
 ### First, the minimum
 

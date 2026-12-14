@@ -10,7 +10,7 @@
 
 QWELL must preserve research anonymity while allowing account recovery. Analytics, support logs or an AI tool could accidentally join records the product keeps separate. A busy reviewer needs a quick way to verify what is collected and retained. Measure the review time for one proposed collection change.
 
-## One workflow to demo by 8:15
+## One workflow to demo by 8:00
 
 Use two mock devices. On the first, save a harmless account preference and submit a fictional survey answer separately. On the second, restore account access and the preference with a user-held recovery method of your choice. Inspect what the recovery service, research store, logs and agent actually received. Show how a person with access to the account still cannot look up its survey answers in your prototype.
 

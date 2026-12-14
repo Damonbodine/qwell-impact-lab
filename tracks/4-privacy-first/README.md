@@ -8,7 +8,7 @@
 
 **If you crack it.** The CTO gets a small, tested pattern volunteers can rerun: recovery on a new phone that never touches survey answers, and a check that stops a risky field before it is stored or logged. The team's January measure is whether a second volunteer can rerun the passing and failing cases and explain exactly what moves to a new device.
 
-## What to demo by 8:15
+## What to demo by 8:00
 
 ### First, the minimum
 

@@ -70,7 +70,7 @@ New to QWELL? [`CONTEXT.md`](CONTEXT.md) covers QWELL, GREATER and the words you
 
 The full version, with the reasons, is in [`GUARDRAILS.md`](GUARDRAILS.md). Judges treat them as part of the challenge.
 
-## Submit by 8:15 pm
+## Submit by 8:00 pm
 
 One per team: your repo link with [`SUBMISSION.md`](SUBMISSION.md) filled in at its root. It covers the demo, how another volunteer runs and pauses your prototype, what it costs after the free credits, which decisions stay with a person, and a measure for January. A short screen recording helps.
 

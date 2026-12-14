@@ -8,7 +8,7 @@
 
 **If you crack it.** New numbers come in once, and the leadership view and a partner's view both update, with every number showing its date, definition and denominator. Clayton sees the exception that needs a decision, and partners get a number they can explain accurately.
 
-## What to demo by 8:15
+## What to demo by 8:00
 
 ### First, the minimum
 

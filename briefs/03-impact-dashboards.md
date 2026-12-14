@@ -10,7 +10,7 @@ The marketing director at Blanco Credit Union (sponsor `S004`, City tier). Their
 
 Today a renewal recap is a hand-written email with a few numbers in it. QWELL can't hand sponsors anything about individual members, and doesn't want to. What it can share is totals: members, vouches, rewards redeemed, events, newsletter reach. Small numbers are withheld so nobody can be singled out. The sponsor needs something they can forward that makes the case honestly.
 
-## What "done" looks like by 8:15
+## What "done" looks like by 8:00
 
 A **sponsor impact page** (a web page or a one-page PDF) for `S004`. Build it so it works for any sponsor in [`data/shared/sponsors.csv`](../data/shared/sponsors.csv). It:
 
